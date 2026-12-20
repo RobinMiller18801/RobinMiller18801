@@ -1,16 +1,37 @@
-## Hi there 👋
+# Morning, I'm RobinMiller18801
 
-<!--
-**RobinMiller18801/RobinMiller18801** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Estonian native, Hindi speaker
 
-Here are some ideas to get you started:
+> Freelance developer | JavaScript & React. Debugging something, probably. Into synths. 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolbox
+
+- `C++ & Python`
+- `SQL & PostgreSQL`
+- `OCaml`
+- `Kotlin`
+- `Swift`
+- `Python, Go & Rust`
+- `C++`
+
+### Right now
+
+- 📚 Learning Julia and PHP
+- 🔨 Building a game prototype
+
+### When I'm not coding
+
+- Enjoys thrifting
+- A firm believer in good documentation
+
+### A few things about me
+
+- 💬 Ask me about performance
+- 🌱 Learning Thai and Korean
+- 🎯 Interested in distributed systems and databases
+
+### Languages
+
+- Native Catalan, learning Japanese
+
+_Feel free to reach out if something here resonates._
